@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>items</key>
+	<array>
+		<dict>
+			<key>assets</key>
+			<array>
+				<dict>
+					<key>kind</key>
+					<string>software-package</string>
+					<key>url</key>
+					<string>https://raw.githubusercontent.com/lichuanwei66-beep/-/main/%E7%BA%A2%E6%9E%9C%E6%9E%9C_1.3.70_20261210_054143.ipa</string>
+				</dict>
+			</array>
+			<key>metadata</key>
+			<dict>
+				<key>bundle-identifier</key>
+				<string>com.kapul.hongguo</string>
+				<key>bundle-version</key>
+				<string>1.3.70</string>
+				<key>kind</key>
+				<string>software</string>
+				<key>title</key>
+				<string>红果果</string>
+			</dict>
+		</dict>
+	</array>
+</dict>
+</plist>
